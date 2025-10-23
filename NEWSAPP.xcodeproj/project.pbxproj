@@ -10,11 +10,9 @@
 		296E0CC32E7A804C00B02FCE /* BaseCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CA62E7A804C00B02FCE /* BaseCoordinator.swift */; };
 		296E0CC42E7A804C00B02FCE /* HostingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CA72E7A804C00B02FCE /* HostingController.swift */; };
 		296E0CC52E7A804C00B02FCE /* MainCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CA82E7A804C00B02FCE /* MainCoordinator.swift */; };
-		296E0CC62E7A804C00B02FCE /* ImageDownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CAA2E7A804C00B02FCE /* ImageDownloadManager.swift */; };
-		296E0CC72E7A804C00B02FCE /* ImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CAB2E7A804C00B02FCE /* ImageView.swift */; };
 		296E0CC82E7A804C00B02FCE /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CAD2E7A804C00B02FCE /* APIService.swift */; };
 		296E0CC92E7A804C00B02FCE /* NetfoxConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CAE2E7A804C00B02FCE /* NetfoxConfiguration.swift */; };
-		296E0CCA2E7A804C00B02FCE /* NewsResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CAF2E7A804C00B02FCE /* NewsResponse.swift */; };
+		296E0CCA2E7A804C00B02FCE /* PostsResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CAF2E7A804C00B02FCE /* PostsResponse.swift */; };
 		296E0CCB2E7A804C00B02FCE /* HomeCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CB12E7A804C00B02FCE /* HomeCoordinator.swift */; };
 		296E0CCC2E7A804C00B02FCE /* HomeScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CB22E7A804C00B02FCE /* HomeScreenView.swift */; };
 		296E0CCD2E7A804C00B02FCE /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CB32E7A804C00B02FCE /* HomeViewModel.swift */; };
@@ -22,20 +20,17 @@
 		296E0CCF2E7A804C00B02FCE /* SplashScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CB62E7A804C00B02FCE /* SplashScreenView.swift */; };
 		296E0CD02E7A804C00B02FCE /* SplashScreenViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CB72E7A804C00B02FCE /* SplashScreenViewModel.swift */; };
 		296E0CD12E7A804C00B02FCE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CBA2E7A804C00B02FCE /* AppDelegate.swift */; };
-		296E0CD32E7A804C00B02FCE /* NEWSAPP.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CBD2E7A804C00B02FCE /* NEWSAPP.xcdatamodeld */; };
-		296E0CD52E7A804C00B02FCE /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CBF2E7A804C00B02FCE /* Persistence.swift */; };
 		296E0CD62E7A804C00B02FCE /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CC02E7A804C00B02FCE /* SceneDelegate.swift */; };
 		296E0CD72E7A804C00B02FCE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 296E0CBB2E7A804C00B02FCE /* Assets.xcassets */; };
 		296E0CDA2E7A808000B02FCE /* EnterAnimation.json in Resources */ = {isa = PBXBuildFile; fileRef = 296E0CD92E7A808000B02FCE /* EnterAnimation.json */; };
 		296E0CDC2E7A808800B02FCE /* LottieView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CDB2E7A808800B02FCE /* LottieView.swift */; };
 		296E0CDE2E7A808B00B02FCE /* LottieType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CDD2E7A808B00B02FCE /* LottieType.swift */; };
 		296E0CE22E7A80D100B02FCE /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 296E0CE12E7A80D100B02FCE /* Lottie */; };
-		296E0CE52E7A80E200B02FCE /* SDWebImageSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = 296E0CE42E7A80E200B02FCE /* SDWebImageSwiftUI */; };
 		296E0CE82E7A80EE00B02FCE /* netfox in Frameworks */ = {isa = PBXBuildFile; productRef = 296E0CE72E7A80EE00B02FCE /* netfox */; };
 		296E0CF12E7A8E1100B02FCE /* ScreenSize.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0CF02E7A8E1100B02FCE /* ScreenSize.swift */; };
-		296E0D0D2E7AAC2B00B02FCE /* ArticleDetailCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0D0C2E7AAC2700B02FCE /* ArticleDetailCoordinator.swift */; };
-		296E0D0F2E7AADCE00B02FCE /* ArticleDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0D0E2E7AADCE00B02FCE /* ArticleDetailViewModel.swift */; };
-		296E0D112E7AADD300B02FCE /* ArticleDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0D102E7AADD300B02FCE /* ArticleDetailView.swift */; };
+		296E0D0D2E7AAC2B00B02FCE /* PostDetailCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0D0C2E7AAC2700B02FCE /* PostDetailCoordinator.swift */; };
+		296E0D0F2E7AADCE00B02FCE /* PostDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0D0E2E7AADCE00B02FCE /* PostDetailViewModel.swift */; };
+		296E0D112E7AADD300B02FCE /* PostDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0D102E7AADD300B02FCE /* PostDetailView.swift */; };
 		296E0D132E7AAF0C00B02FCE /* HapticEffectType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0D122E7AAF0B00B02FCE /* HapticEffectType.swift */; };
 		296E0D182E7AC25900B02FCE /* String + Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296E0D172E7AC25000B02FCE /* String + Extension.swift */; };
 /* End PBXBuildFile section */
@@ -44,11 +39,9 @@
 		296E0CA62E7A804C00B02FCE /* BaseCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseCoordinator.swift; sourceTree = "<group>"; };
 		296E0CA72E7A804C00B02FCE /* HostingController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostingController.swift; sourceTree = "<group>"; };
 		296E0CA82E7A804C00B02FCE /* MainCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainCoordinator.swift; sourceTree = "<group>"; };
-		296E0CAA2E7A804C00B02FCE /* ImageDownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageDownloadManager.swift; sourceTree = "<group>"; };
-		296E0CAB2E7A804C00B02FCE /* ImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageView.swift; sourceTree = "<group>"; };
 		296E0CAD2E7A804C00B02FCE /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
 		296E0CAE2E7A804C00B02FCE /* NetfoxConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetfoxConfiguration.swift; sourceTree = "<group>"; };
-		296E0CAF2E7A804C00B02FCE /* NewsResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsResponse.swift; sourceTree = "<group>"; };
+		296E0CAF2E7A804C00B02FCE /* PostsResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostsResponse.swift; sourceTree = "<group>"; };
 		296E0CB12E7A804C00B02FCE /* HomeCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeCoordinator.swift; sourceTree = "<group>"; };
 		296E0CB22E7A804C00B02FCE /* HomeScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreenView.swift; sourceTree = "<group>"; };
 		296E0CB32E7A804C00B02FCE /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
@@ -57,17 +50,15 @@
 		296E0CB72E7A804C00B02FCE /* SplashScreenViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashScreenViewModel.swift; sourceTree = "<group>"; };
 		296E0CBA2E7A804C00B02FCE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		296E0CBB2E7A804C00B02FCE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		296E0CBF2E7A804C00B02FCE /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
 		296E0CC02E7A804C00B02FCE /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		296E0CC22E7A804C00B02FCE /* NEWSAPP.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = NEWSAPP.xcdatamodel; sourceTree = "<group>"; };
 		296E0CD92E7A808000B02FCE /* EnterAnimation.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = EnterAnimation.json; sourceTree = "<group>"; };
 		296E0CDB2E7A808800B02FCE /* LottieView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottieView.swift; sourceTree = "<group>"; };
 		296E0CDD2E7A808B00B02FCE /* LottieType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LottieType.swift; sourceTree = "<group>"; };
 		296E0CE92E7A81FF00B02FCE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		296E0CF02E7A8E1100B02FCE /* ScreenSize.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenSize.swift; sourceTree = "<group>"; };
-		296E0D0C2E7AAC2700B02FCE /* ArticleDetailCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleDetailCoordinator.swift; sourceTree = "<group>"; };
-		296E0D0E2E7AADCE00B02FCE /* ArticleDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleDetailViewModel.swift; sourceTree = "<group>"; };
-		296E0D102E7AADD300B02FCE /* ArticleDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleDetailView.swift; sourceTree = "<group>"; };
+		296E0D0C2E7AAC2700B02FCE /* PostDetailCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostDetailCoordinator.swift; sourceTree = "<group>"; };
+		296E0D0E2E7AADCE00B02FCE /* PostDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostDetailViewModel.swift; sourceTree = "<group>"; };
+		296E0D102E7AADD300B02FCE /* PostDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostDetailView.swift; sourceTree = "<group>"; };
 		296E0D122E7AAF0B00B02FCE /* HapticEffectType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticEffectType.swift; sourceTree = "<group>"; };
 		296E0D172E7AC25000B02FCE /* String + Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String + Extension.swift"; sourceTree = "<group>"; };
 		29DF9B942E7A7EFC00DCB2DE /* NEWSAPP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NEWSAPP.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -78,7 +69,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				296E0CE52E7A80E200B02FCE /* SDWebImageSwiftUI in Frameworks */,
 				296E0CE22E7A80D100B02FCE /* Lottie in Frameworks */,
 				296E0CE82E7A80EE00B02FCE /* netfox in Frameworks */,
 			);
@@ -103,7 +93,6 @@
 				296E0D122E7AAF0B00B02FCE /* HapticEffectType.swift */,
 				296E0D142E7AAF3300B02FCE /* Extension */,
 				296E0CEF2E7A8E0200B02FCE /* ScreenSize */,
-				296E0CEA2E7A82F500B02FCE /* ImageDownloader */,
 				296E0CDF2E7A809100B02FCE /* Animation */,
 			);
 			path = Helper;
@@ -114,7 +103,7 @@
 			children = (
 				296E0CAD2E7A804C00B02FCE /* APIService.swift */,
 				296E0CAE2E7A804C00B02FCE /* NetfoxConfiguration.swift */,
-				296E0CAF2E7A804C00B02FCE /* NewsResponse.swift */,
+				296E0CAF2E7A804C00B02FCE /* PostsResponse.swift */,
 			);
 			path = Networking;
 			sourceTree = "<group>";
@@ -142,7 +131,7 @@
 		296E0CB92E7A804C00B02FCE /* Scenes */ = {
 			isa = PBXGroup;
 			children = (
-				296E0D0B2E7AAC1800B02FCE /* ArticleDetail */,
+				296E0D0B2E7AAC1800B02FCE /* PostDetail */,
 				296E0CB42E7A804C00B02FCE /* HomeScreen */,
 				296E0CB82E7A804C00B02FCE /* SplashScreen */,
 			);
@@ -158,7 +147,6 @@
 				296E0CB02E7A804C00B02FCE /* Networking */,
 				296E0CB92E7A804C00B02FCE /* Scenes */,
 				296E0CBB2E7A804C00B02FCE /* Assets.xcassets */,
-				296E0CBD2E7A804C00B02FCE /* NEWSAPP.xcdatamodeld */,
 			);
 			path = NEWSAPP;
 			sourceTree = "<group>";
@@ -166,7 +154,6 @@
 		296E0CD82E7A805000B02FCE /* App */ = {
 			isa = PBXGroup;
 			children = (
-				296E0CBF2E7A804C00B02FCE /* Persistence.swift */,
 				296E0CC02E7A804C00B02FCE /* SceneDelegate.swift */,
 				296E0CBA2E7A804C00B02FCE /* AppDelegate.swift */,
 				296E0CA92E7A804C00B02FCE /* Base */,
@@ -184,15 +171,6 @@
 			path = Animation;
 			sourceTree = "<group>";
 		};
-		296E0CEA2E7A82F500B02FCE /* ImageDownloader */ = {
-			isa = PBXGroup;
-			children = (
-				296E0CAA2E7A804C00B02FCE /* ImageDownloadManager.swift */,
-				296E0CAB2E7A804C00B02FCE /* ImageView.swift */,
-			);
-			path = ImageDownloader;
-			sourceTree = "<group>";
-		};
 		296E0CEF2E7A8E0200B02FCE /* ScreenSize */ = {
 			isa = PBXGroup;
 			children = (
@@ -201,14 +179,14 @@
 			path = ScreenSize;
 			sourceTree = "<group>";
 		};
-		296E0D0B2E7AAC1800B02FCE /* ArticleDetail */ = {
+		296E0D0B2E7AAC1800B02FCE /* PostDetail */ = {
 			isa = PBXGroup;
 			children = (
-				296E0D0C2E7AAC2700B02FCE /* ArticleDetailCoordinator.swift */,
-				296E0D0E2E7AADCE00B02FCE /* ArticleDetailViewModel.swift */,
-				296E0D102E7AADD300B02FCE /* ArticleDetailView.swift */,
+				296E0D0C2E7AAC2700B02FCE /* PostDetailCoordinator.swift */,
+				296E0D0E2E7AADCE00B02FCE /* PostDetailViewModel.swift */,
+				296E0D102E7AADD300B02FCE /* PostDetailView.swift */,
 			);
-			path = ArticleDetail;
+			path = PostDetail;
 			sourceTree = "<group>";
 		};
 		296E0D142E7AAF3300B02FCE /* Extension */ = {
@@ -253,7 +231,6 @@
 			name = NEWSAPP;
 			packageProductDependencies = (
 				296E0CE12E7A80D100B02FCE /* Lottie */,
-				296E0CE42E7A80E200B02FCE /* SDWebImageSwiftUI */,
 				296E0CE72E7A80EE00B02FCE /* netfox */,
 			);
 			productName = NEWSAPP;
@@ -286,7 +263,6 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				296E0CE02E7A80D100B02FCE /* XCRemoteSwiftPackageReference "lottie-ios" */,
-				296E0CE32E7A80E200B02FCE /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */,
 				296E0CE62E7A80EE00B02FCE /* XCRemoteSwiftPackageReference "netfox" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -322,11 +298,9 @@
 				296E0D182E7AC25900B02FCE /* String + Extension.swift in Sources */,
 				296E0CF12E7A8E1100B02FCE /* ScreenSize.swift in Sources */,
 				296E0CC52E7A804C00B02FCE /* MainCoordinator.swift in Sources */,
-				296E0CC62E7A804C00B02FCE /* ImageDownloadManager.swift in Sources */,
-				296E0CC72E7A804C00B02FCE /* ImageView.swift in Sources */,
 				296E0CC82E7A804C00B02FCE /* APIService.swift in Sources */,
 				296E0CC92E7A804C00B02FCE /* NetfoxConfiguration.swift in Sources */,
-				296E0CCA2E7A804C00B02FCE /* NewsResponse.swift in Sources */,
+				296E0CCA2E7A804C00B02FCE /* PostsResponse.swift in Sources */,
 				296E0CCB2E7A804C00B02FCE /* HomeCoordinator.swift in Sources */,
 				296E0CCC2E7A804C00B02FCE /* HomeScreenView.swift in Sources */,
 				296E0CCD2E7A804C00B02FCE /* HomeViewModel.swift in Sources */,
@@ -335,12 +309,10 @@
 				296E0CCF2E7A804C00B02FCE /* SplashScreenView.swift in Sources */,
 				296E0CD02E7A804C00B02FCE /* SplashScreenViewModel.swift in Sources */,
 				296E0CD12E7A804C00B02FCE /* AppDelegate.swift in Sources */,
-				296E0D0D2E7AAC2B00B02FCE /* ArticleDetailCoordinator.swift in Sources */,
+				296E0D0D2E7AAC2B00B02FCE /* PostDetailCoordinator.swift in Sources */,
 				296E0D132E7AAF0C00B02FCE /* HapticEffectType.swift in Sources */,
-				296E0CD32E7A804C00B02FCE /* NEWSAPP.xcdatamodeld in Sources */,
-				296E0CD52E7A804C00B02FCE /* Persistence.swift in Sources */,
-				296E0D112E7AADD300B02FCE /* ArticleDetailView.swift in Sources */,
-				296E0D0F2E7AADCE00B02FCE /* ArticleDetailViewModel.swift in Sources */,
+				296E0D112E7AADD300B02FCE /* PostDetailView.swift in Sources */,
+				296E0D0F2E7AADCE00B02FCE /* PostDetailViewModel.swift in Sources */,
 				296E0CD62E7A804C00B02FCE /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -555,14 +527,6 @@
 				minimumVersion = 4.5.2;
 			};
 		};
-		296E0CE32E7A80E200B02FCE /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/SDWebImage/SDWebImageSwiftUI.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 3.1.3;
-			};
-		};
 		296E0CE62E7A80EE00B02FCE /* XCRemoteSwiftPackageReference "netfox" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/kasketis/netfox.git";
@@ -579,30 +543,12 @@
 			package = 296E0CE02E7A80D100B02FCE /* XCRemoteSwiftPackageReference "lottie-ios" */;
 			productName = Lottie;
 		};
-		296E0CE42E7A80E200B02FCE /* SDWebImageSwiftUI */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 296E0CE32E7A80E200B02FCE /* XCRemoteSwiftPackageReference "SDWebImageSwiftUI" */;
-			productName = SDWebImageSwiftUI;
-		};
 		296E0CE72E7A80EE00B02FCE /* netfox */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 296E0CE62E7A80EE00B02FCE /* XCRemoteSwiftPackageReference "netfox" */;
 			productName = netfox;
 		};
 /* End XCSwiftPackageProductDependency section */
-
-/* Begin XCVersionGroup section */
-		296E0CBD2E7A804C00B02FCE /* NEWSAPP.xcdatamodeld */ = {
-			isa = XCVersionGroup;
-			children = (
-				296E0CC22E7A804C00B02FCE /* NEWSAPP.xcdatamodel */,
-			);
-			currentVersion = 296E0CC22E7A804C00B02FCE /* NEWSAPP.xcdatamodel */;
-			path = NEWSAPP.xcdatamodeld;
-			sourceTree = "<group>";
-			versionGroupType = wrapper.xcdatamodel;
-		};
-/* End XCVersionGroup section */
 	};
 	rootObject = 29DF9B8C2E7A7EFC00DCB2DE /* Project object */;
 }

@@ -1,5 +1,5 @@
 {
-  "originHash" : "021524526b046335ac27a31055886c7a3e302648dd7e27e8389099f30177117f",
+  "originHash" : "d80e625c4369339ae8088f05f35cd7e66bbc7d6ed344c729bfc94bcfbdb2c6e0",
   "pins" : [
     {
       "identity" : "lottie-ios",
@@ -17,24 +17,6 @@
       "state" : {
         "revision" : "557576032736fd3140422baefb68b8f76c55088f",
         "version" : "1.21.0"
-      }
-    },
-    {
-      "identity" : "sdwebimage",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/SDWebImage/SDWebImage.git",
-      "state" : {
-        "revision" : "34cf2423a2c4088d06a3b08655603b5bc3eeeb3a",
-        "version" : "5.21.2"
-      }
-    },
-    {
-      "identity" : "sdwebimageswiftui",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/SDWebImage/SDWebImageSwiftUI.git",
-      "state" : {
-        "revision" : "451c6dfd5ecec2cf626d1d9ca81c2d4a60355172",
-        "version" : "3.1.3"
       }
     }
   ],

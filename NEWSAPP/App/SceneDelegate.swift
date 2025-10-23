@@ -2,7 +2,7 @@
 //  SceneDelegate.swift
 //  NewsApp
 //
-//  Created by RAM JI DUBEY on 15/09/25.
+//  Created by RAM JI DUBEY on 23/10/25.
 //
 
 import UIKit
@@ -12,7 +12,6 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     var window: UIWindow?
     var coordinator: MainCoordinator!
     var subscriber: AnyCancellable?
-    let persistenceController = PersistenceController.shared
 
     func scene(
         _ scene: UIScene,

@@ -2,24 +2,24 @@
 //  ArticleDetailCoordinator.swift
 //  NEWSAPP
 //
-//  Created by RAM JI DUBEY on 17/09/25.
+//  Created by RAM JI DUBEY on 23/10/25.
 //
 
 import UIKit
 import Combine
 
-final class ArticleDetailCoordinator: BaseCoordinator<Void> {
+final class PostDetailCoordinator: BaseCoordinator<Void> {
     private let navigationController: UINavigationController
-    let article: Article
-    init(navigationController: UINavigationController, article: Article) {
-        self.article = article
+    let post: Post
+    init(navigationController: UINavigationController, post: Post) {
+        self.post = post
         self.navigationController = navigationController
         super.init()
     }
     
     override func start() -> AnyPublisher<Void, Never> {
-        let viewModel = ArticleDetailViewModel(article: article)
-        let view = ArticleDetailView(viewModel: viewModel)
+        let viewModel = PostDetailViewModel(post: post)
+        let view = PostDetailView(viewModel: viewModel)
         let controller = HostingController(rootView: view)
         navigationController.pushViewController(controller, animated: true)
         

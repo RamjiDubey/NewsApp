@@ -2,7 +2,7 @@
 //  HomeScreenView.swift
 //  NewsApp
 //
-//  Created by RAM JI DUBEY on 15/09/25.
+//  Created by RAM JI DUBEY on 23/10/25.
 //
 
 import SwiftUI
@@ -13,7 +13,7 @@ struct HomeScreenView: View {
     var body: some View {
         VStack {
             searchField
-            articleList
+            postsList
         }
     }
     
@@ -56,18 +56,18 @@ struct HomeScreenView: View {
         .padding(.horizontal, 16)
     }
     
-    private var articleList: some View {
+    private var postsList: some View {
         ScrollView(.vertical, showsIndicators: false) {
             if viewModel.isInitalFetch, viewModel.isFetching {
                 PlaceholderView()
             } else {
                 LazyVStack(spacing: 10) {
-                    ForEach(viewModel.articles) { article in
-                        create(article: article)
-                            .id(article.id)
+                    ForEach(viewModel.posts) { post in
+                        create(post: post)
+                            .id(post.id)
                             .frame(width: ScreenSize.screenWidth)
                             .onTapGesture {
-                                viewModel.articleDetail(article)
+                                viewModel.postDetail(post)
                             }
                     }
                 }
@@ -80,30 +80,29 @@ struct HomeScreenView: View {
         .frame(width: ScreenSize.screenWidth)
     }
     
-    private func create(article: Article) -> some View {
-        VStack(alignment: .leading, spacing: 8) {
-            articleImage(article.urlToImage ?? "")
-            Text(article.title ?? "")
+    private func create(post: Post) -> some View {
+        HStack(alignment: .center, spacing: 8) {
+            Text("\(post.userId)")
                 .font(.headline)
                 .foregroundColor(.black)
-                .lineLimit(2)
+            Text(post.title)
+                .font(.headline)
+                .foregroundColor(.black)
+                .lineLimit(3)
                 .truncationMode(.tail)
                 .multilineTextAlignment(.leading)
+            Spacer()
+            Image(post.isFavorite ? .likedButton : .likeButton)
+                .resizable()
+                .frame(width: 16, height: 16)
+                .onTapGesture {
+                    viewModel.toggleFavorite(for: post)
+                }
         }
+        .padding(8)
         .background(.secondary.opacity(0.4))
-        .frame(height: ScreenSize.screenHeight / 4)
         .cornerRadius(10)
         .padding()
-    }
-    
-    private func articleImage(_ urlString: String) -> some View {
-        GeometryReader { reader in
-            ImageView(url: URL(string: urlString))
-                .clipped()
-                .aspectRatio(1, contentMode: .fill)
-                .frame(width: reader.size.width, height: reader.size.height)
-                .cornerRadius(10)
-        }
     }
 }
 

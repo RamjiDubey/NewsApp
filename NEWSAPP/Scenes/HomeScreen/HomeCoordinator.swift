@@ -2,7 +2,7 @@
 //  HomeCoordinator.swift
 //  NewsApp
 //
-//  Created by RAM JI DUBEY on 15/09/25.
+//  Created by RAM JI DUBEY on 23/10/25.
 //
 
 import UIKit
@@ -22,16 +22,16 @@ final class HomeCoordinator: BaseCoordinator<Void> {
         let controller = HostingController(rootView: view)
         navigationController.setViewControllers([controller], animated: true)
         
-        viewModel.actionEvent.sink {[weak self] article in
-            self?.coordinateToArticleDetail(article)
+        viewModel.actionEvent.sink {[weak self] post in
+            self?.coordinateToPostDetail(post)
         }
         .store(in: &subscribers)
         
         return Empty<Void, Never>(completeImmediately: false).eraseToAnyPublisher()
     }
     
-    private func coordinateToArticleDetail(_ article: Article) {
-        let coordinator = ArticleDetailCoordinator(navigationController: navigationController, article: article)
+    private func coordinateToPostDetail(_ post: Post) {
+        let coordinator = PostDetailCoordinator(navigationController: navigationController, post: post)
         coordinate(to: coordinator)
             .sink(receiveValue: {})
             .store(in: &subscribers)
